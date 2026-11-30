@@ -337,7 +337,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_1,
-      text : r'\sqrt{3x} + 2 = 8',
+      text : r'\sqrt{3x} + 2 = 8.',
       isMath : true,
       position : 2
     );
@@ -402,7 +402,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_2,
-      text : r'3x + 2\sqrt{5} = 4\sqrt{5} + 7',
+      text : r'3x + 2\sqrt{5} = 4\sqrt{5} + 7.',
       isMath : true,
       position : 2
     );
@@ -461,7 +461,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_3,
-      text : r'\frac{3}{\sqrt{2}}x + \frac{2}{\sqrt{8}}x = 5\sqrt{2}',
+      text : r'\frac{3}{\sqrt{2}}x + \frac{2}{\sqrt{8}}x = 5\sqrt{2}.',
       isMath : true,
       position : 1
     );
@@ -529,7 +529,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_4,
-      text : r'\frac{2x - \sqrt{3}}{3} + \frac{x + \sqrt{3}}{2} = 5',
+      text : r'\frac{2x - \sqrt{3}}{3} + \frac{x + \sqrt{3}}{2} = 5.',
       isMath : true,
       position : 2
     );
@@ -580,7 +580,7 @@ class SurdEquationsSeed {
       position : 10
     );
 
-    final paragraphId_3 = await ParagraphHelper.appendParagraphBlocks(db)
+    final paragraphId_3 = await ParagraphHelper.appendParagraphBlocks(db);
 
     await ParagraphHelper.appendParagraphLink(
       db,
@@ -727,7 +727,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_5,
-      text : '  Some equation involving surds have the unknown value on both sides to remove the square root, we may obtain solution that do not satisfy the original equation. these are called ',
+      text : '  Some equation involving surds have the unknown value on both sides to remove the square root, we may obtain solution that do not satisfy the original equation. These are called ',
       position : 1
     );
 
@@ -742,6 +742,461 @@ class SurdEquationsSeed {
       position : 2
     );
 
-    await ParagraphHelper.appendTextPart()
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '. Therefore, we must learn how to identify and reject them by checking our answer in the original equation.\n\n',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '  An extraneous solution is a value obtained while solving an equation that does not satisfy the original equation.\n\n',
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '  In simple terms, it is an answer that appears during mathematical working but is not actually a correct solution to the original equation.\n\n',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '  Extraneous solution commonly occur when we square both side of an equation involving surds. Squaring make both negative and positive values produce the same result.\n\n',
+      position : 6
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : 'For example:\n',
+      style : {
+        'color' : 'amber',
+        'fontSize' : 16
+      },
+      position : 7
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : r'''(-4)^2 = 4^2
+      
+      16 = 16''',
+      isMath : true,
+      position : 8
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '  Therefore, an equation obtained after squaring may have additional possible solution. To identify extraneous solution, we use a method called substitution, which means putting each possible answer back into the original equation to see whether it make the equation true.',
+      position : 9
+    );
+
+    final exampleLessonId_5 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 14
+    );
+
+    final exampleParagraphIdQuestion_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_5,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_5,
+      text : r'\sqrt{x + 5} = 4.',
+      isMath : true,
+      position : 2
+    );
+
+    final exampleParagraphIdSolution_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_5,
+      text : r'''\sqrt{x + 5} = 4
+      
+      (\sqrt{x + 5})^2 = 4^2
+      
+      x + 5 = 16
+      
+      x = 16 - 5
+      
+      x = 11''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_5,
+      text : r'x = 11',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_5,
+      title : 'Example 1',
+      paragraphQuestion : exampleParagraphIdQuestion_5,
+      paragraphSolution : exampleParagraphIdSolution_5,
+      paragraphAnswer : exampleParagraphIdAnswer_5
+    );
+
+    final exampleLessonId_6 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 15
+    );
+
+    final exampleParagraphIdQuestion_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : r'\sqrt{3x - 2} = x.',
+      isMath : true,
+      position : 2
+    );
+
+    final exampleParagraphIdSolution_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_6,
+      text : r'''\sqrt{3x - 2} = x
+      
+      (\sqrt{3x - 2})^2 = x^2
+      
+      3x - 2 = x^2
+      
+      x^2 + 3x - 2 = 0
+      
+      (x - 1)(x - 2) = 0
+      
+      x = 1 or x = 2
+      
+      x = 1:
+      
+      \sqrt{3(1) - 2} = 1
+      
+      3(1) - 2 = 1^2
+      
+      1 = 1
+      
+      x = 2:
+      
+      \sqrt{3(2) - 2} = 2
+      
+      3(2) - 2 = 2^2
+      
+      4 = 4
+      
+      \therefore x = 1 or x = 2''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_6,
+      text : r'x = 1 or x = 2',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_6,
+      title : 'Example 2',
+      paragraphQuestion : exampleParagraphIdQuestion_6,
+      paragraphSolution : exampleParagraphIdSolution_6,
+      paragraphAnswer : exampleParagraphIdAnswer_6
+    );
+
+    final exampleLessonId_7 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 16
+    );
+
+    final exampleParagraphIdQuestion_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : r'\sqrt{5x + 4} = x - 2.',
+      isMath : true,
+      position : 2
+    );
+
+    final exampleParagraphIdSolution_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_7,
+      text : r'''\sqrt{5x + 4} = x - 2
+      
+      5x + 4 = (x - 2)^2
+      
+      5x + 4 = x^2 - 4x + 4
+      
+      0 = x^2 - 4x - 5x + 4 - 4
+      
+      x^2 - 9x = 0
+      
+      x(x - 9) = 0
+      
+      \therefore x = 0 or x = 9
+      
+      x = 0: 
+      
+      \sqrt{5(0) + 4} = 0 - 2
+      
+      \sqrt{4} = -2
+      
+      2 \neq -2
+      
+      x = 9:
+      
+      \sqrt{5(9) + 4} = 9 - 2
+      
+      \sqrt{49} = 7
+      
+      7 = 7
+      
+      \therefore x = 9''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_7,
+      text : r'x = 9',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_7,
+      title : 'Example 3',
+      paragraphQuestion : exampleParagraphIdQuestion_7,
+      paragraphSolution : exampleParagraphIdSolution_7,
+      paragraphAnswer : exampleParagraphIdAnswer_7
+    );
+
+    final exampleLessonId_8 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 17
+    );
+
+    final exampleParagraphIdQuestion_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_8,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_8,
+      text : r'\sqrt{x + 6} = \sqrt{2x - 3} - 1.',
+      isMath : true,
+      position : 2
+    );
+
+    final exampleParagraphIdSolution_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_8,
+      text : r'''\sqrt{x + 6} = \sqrt{2x - 3} - 1
+      
+      x + 6 = (\sqrt{2x - 3} - 1)^2
+      
+      x + 6 = 2x - 3 - 2\sqrt{2x - 3} + 1
+      
+      x + 6 = 2x - 2 - 2\sqrt{2x - 3}
+      
+      2\sqrt{2x - 3} = 2x - 2 - x - 6
+      
+      2\sqrt{2x - 3} = x - 8
+      
+      (2\sqrt{2x - 3})^2 = (x - 8)^2
+      
+      4(2x - 3) = x^2 - 16x + 64
+      
+      8x - 12 = x^2 - 16x + 64
+      
+      0 = x^2 - 16x - 8x + 64 + 12
+      
+      x^2 - 24x + 76 = 0
+      
+      x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+      
+      \therefore x = \frac{24 \pm \sqrt{(-24)^2 - 4(1)(76)}}{2}
+      
+      x = \frac{24 \pm \sqrt{576 - 304}}{2}
+      
+      x = \frac{24 \pm \sqrt{272}}{2}
+      
+      x = \frac{24 \pm 4\sqrt{17}}{2}
+      
+      x = 12 \pm 2\sqrt{17}
+      
+      \therefore x = 12 + 2\sqrt{17}''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_8,
+      text : r'x = 12 + 2\sqrt{17}',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_8,
+      title : 'Example 4',
+      paragraphQuestion : exampleParagraphIdQuestion_8,
+      paragraphSolution : exampleParagraphIdSolution_8,
+      paragraphAnswer : exampleParagraphIdAnswer_8
+    );
+
+    final exampleLessonId_9 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 18
+    );
+
+    final exampleParagraphIdQuestion_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : r'\sqrt{4x + 1} + \sqrt{x + 1} = 5.',
+      isMath : true,
+      position : 2
+    );
+
+    final exampleParagraphIdSolution_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_9,
+      text : r'''\sqrt{4x + 1} + \sqrt{x + 1} = 5
+      
+      \sqrt{4x + 1} = 5 - \sqrt{x + 1}
+      
+      4x + 1 = (5 - \sqrt{x + 1})^2
+      
+      4x + 1 = 25 - 10\sqrt{x + 1} + (x + 1)
+      
+      4x + 1 = 26 + x - 10\sqrt{x + 1}
+      
+      4x - x + 1 - 26 = -10\sqrt{x + 1}
+      
+      3x - 25 = -10\sqrt{x + 1}
+      
+      25 - 3x = 10\sqrt{x + 1}
+      
+      (25 - 3x)^2 = 100(x + 1)
+      
+      625 - 150x + 9x^2 = 100x + 100
+      
+      9x^2 - 250x + 525 = 0
+      
+      x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+      
+      \therefore x = \frac{250 \pm \sqrt{(-250)^2 - 4(9)(525)}}{2(9)}
+      
+      x = \frac{250 \pm \sqrt{62500 - 18900}}{18}
+      
+      x = \frac{250 \pm \sqrt{43600}}{18}
+      
+      x = \frac{250 \pm 20\sqrt{109}}{18}
+      
+      x = \frac{125 \pm 10\sqrt{109}}{9}
+      
+      \therefore x = \frac{125 - 10\sqrt{109}}{9}''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_9,
+      text : r'x = \frac{125 - 10\sqrt{109}}{9}',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_9,
+      title : 'Example 5',
+      paragraphQuestion : exampleParagraphIdQuestion_9,
+      paragraphSolution : exampleParagraphIdSolution_9,
+      paragraphAnswer : exampleParagraphIdAnswer_9
+    );
+
+    final quizParagraphIdQuestion_1 = await ParagraphHelper.appendParagraphBlocks(db);
   }
 }
