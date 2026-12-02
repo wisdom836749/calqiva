@@ -1,0 +1,10 @@
+# protect virtual environment
+venv/
+
+# python temporary files
+__pycache__/
+*py[cod]
+
+# private environment variables
+.env
+.env.*
