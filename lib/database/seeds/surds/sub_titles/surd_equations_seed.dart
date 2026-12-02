@@ -1198,5 +1198,256 @@ class SurdEquationsSeed {
     );
 
     final quizParagraphIdQuestion_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_1,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_1,
+      text : r'x + \sqrt{5} = 9.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_1,
+      text : r'x = 78',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_1,
+      text : r'x = \frac{9}{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_1,
+      text : r'x = 9 - \sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_1,
+      text : r'x = 9',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_1,
+      text : r'''x + \sqrt{5} = 9
+
+      x = 9 - \sqrt{5}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_1,
+      text : r'x = 9 - \sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_1,
+      option0 : quizParagraphIdOption0_1,
+      option1 : quizParagraphIdOption1_1,
+      option2 : quizParagraphIdOption2_1,
+      option3 : quizParagraphIdOption3_1,
+      solution : quizParagraphIdSolution_1,
+      correctAnswer : quizParagraphIdCorrectAnswer_1
+    );
+
+    final quizParagraphIdQuestion_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : r'2\sqrt{5x} + 3 = 13.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_2,
+      text : r'x = \sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_2,
+      text : r'x = 10\sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_2,
+      text : r'x = 5\sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_2,
+      text : r'x = \frac{\sqrt{5}}{10}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_2,
+      text : r'''2\sqrt{5x} + 3 = 13
+      
+      2\sqrt{5x} = 13 - 3
+      
+      2\sqrt{5x} = 10
+      
+      x = \frac{10}{2\sqrt{5}}
+      
+      x = \frac{10}{2\sqrt{5}} \times \frac{\sqrt{5}}{\sqrt{5}}
+      
+      x = \frac{10\sqrt{5}}{10}
+      
+      x = \sqrt{5}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_2,
+      text : r'x = \sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdCorrectAnswer_2,
+      option0 : quizParagraphIdOption0_2,
+      option1 : quizParagraphIdOption1_2,
+      option2 : quizParagraphIdOption2_2,
+      option3 : quizParagraphIdOption3_2,
+      solution : quizParagraphIdSolution_2,
+      correctAnswer : quizParagraphIdCorrectAnswer_2
+    );
+
+    final quizParagraphIdQuestion_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_3,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_3,
+      text : r'\frac{2x + \sqrt{3}}{\sqrt{3}} = 5.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_3,
+      text : r'x = \sqrt{3}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_3,
+      text : r'x = \frac{\sqrt{3}}{2}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_3,
+      text : r'x = \frac{5}{2}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_3,
+      text : r'x = 2\sqrt{3}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolutio_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart()
   }
 }
