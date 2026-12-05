@@ -1446,8 +1446,529 @@ class SurdEquationsSeed {
       position : 1
     );
 
-    final quizParagraphIdSolutio_3 = await ParagraphHelper.appendParagraphBlocks(db);
+    final quizParagraphIdSolution_3 = await ParagraphHelper.appendParagraphBlocks(db);
 
-    await ParagraphHelper.appendTextPart()
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_3,
+      text : r'''\frac{2x + \sqrt{3}}{\sqrt{3}} = 5
+      
+      2x + \sqrt{3} = 5\sqrt{3}
+      
+      2x = 5\sqrt{3} - \sqrt{3}
+      
+      2x = 4\sqrt{3}
+      
+      x = 2\sqrt{3}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_3,
+      text : r'x = 2\sqrt{3}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_3,
+      option0 : quizParagraphIdOption0_3,
+      option1 : quizParagraphIdOption1_3,
+      option2 : quizParagraphIdOption2_3,
+      option3 : quizParagraphIdOption3_3,
+      solution : quizParagraphIdSolution_3,
+      correctAnswer : quizParagraphIdCorrectAnswer_3
+    );
+
+    final quizParagraphIdQuestion_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : r'\frac{3\sqrt{2}(x + 1) - 2\sqrt{2}}{2\sqrt{2}} = 4.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_4,
+      text : r'x = \frac{8}{3}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_4,
+      text : r'x = \frac{3}{3}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_4,
+      text : r'x = \frac{7}{3}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_4,
+      text : r'x = \frac{4}{3}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_4,
+      text : r'''\frac{3\sqrt{2}(x + 1) - 2\sqrt{2}}{2\sqrt{2}} = 4
+      
+      3\sqrt{2}(x + 1) - 2\sqrt{2} = 8\sqrt{2}
+      
+      3\sqrt{2x} + 3\sqrt{2} - 2\sqrt{2} = 8\sqrt{2}
+      
+      3\sqrt{2x} + \sqrt{2} = 8\sqrt{2}
+      
+      3\sqrt{2x} = 8\sqrt{2} - \sqrt{2}
+      
+      3\sqrt{2x} = 7\sqrt{2}
+      
+      x = \frac{7\sqrt{2}}{3\sqrt{2}}
+      
+      x = \frac{7}{3}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_4,
+      text : r'x = \frac{7}{3}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_4,
+      option0 : quizParagraphIdOption0_4,
+      option1 : quizParagraphIdOption1_4,
+      option2 : quizParagraphIdOption2_4,
+      option3 : quizParagraphIdOption3_4,
+      solution : quizParagraphIdSolution_4,
+      correctAnswer : quizParagraphIdCorrectAnswer_4
+    );
+
+    final quizParagraphIdQuestion_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_5,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_5,
+      text : r'2\sqrt{3}(x + 4) = 7\sqrt{3}.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_5,
+      text : r'x = -\frac{1}{2}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_5,
+      text : r'x = -2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_5,
+      text : r'x = -6',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_5,
+      text : r'x = -\frac{2}{6}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_5,
+      text : r'''2\sqrt{3}(x + 4) = 7\sqrt{3}
+      
+      2\sqrt{3}x + 8\sqrt{3} = 7\sqrt{3}
+      
+      2\sqrt{3}x = 7\sqrt{3} - 8\sqrt{3}
+      
+      2\sqrt{3}x = -\sqrt{3}
+      
+      x = \frac{-\sqrt{3}}{2\sqrt{3}}
+      
+      x = \frac{-\sqrt{3}}{2\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}}
+      
+      x = \frac{-3}{6}
+      
+      x = -\frac{1}{2}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_5,
+      text : r'x = -\frac{1}{2}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_5,
+      option0 : quizParagraphIdOption0_5,
+      option1 : quizParagraphIdOption1_5,
+      option2 : quizParagraphIdOption2_5,
+      option3 : quizParagraphIdOption3_5,
+      solution : quizParagraphIdSolution_5,
+      correctAnswer : quizParagraphIdCorrectAnswer_5
+    );
+
+    final quizParagraphIdQuestion_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : r'\sqrt{3x - 2} = 4.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_6,
+      text : r'x = 18',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_6,
+      text : r'x = 16',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_6,
+      text : r'x = 6',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_6,
+      text : r'x = 3',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_6,
+      text : r'''\sqrt{3x - 2} = 4
+      
+      (\sqrt{3x - 2})^2 = 4^2
+      
+      3x - 2 = 16
+      
+      3x = 16 + 2
+      
+      3x = 18
+      
+      x = \frac{18}{3}
+      
+      x = 6''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_6,
+      text : r'x = 6',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_6,
+      option0 : quizParagraphIdOption0_6,
+      option1 : quizParagraphIdOption1_6,
+      option2 : quizParagraphIdOption2_6,
+      option3 : quizParagraphIdOption3_6,
+      solution : quizParagraphIdSolution_6,
+      correctAnswer : quizParagraphIdCorrectAnswer_6
+    );
+
+    final quizParagraphIdQuestion_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : r'\sqrt{2x + 3} = x.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_7,
+      text : r'x = -1',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_7,
+      text : r'x = 3 0r x = -1',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_7,
+      text : r'x = 3',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_7,
+      text : r'x = -\frac{1}{3}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_7,
+      text : r'''\sqrt{2x + 3} = x
+      
+      (\sqrt{2x + 3})^2 = x^2
+      
+      2x + 3 = x^2
+      
+      0 = x^2 - 2x - 3
+      
+      x^2 - 2x - 3 = 0
+      
+      (x - 3)(x + 1) = 0
+      
+      \therefore x = 3 or x = -1
+      
+      x = 3:
+      
+      \sqrt{2(3) + 3} = 3
+      
+      \sqrt{9} = 3
+      
+      3 = 3
+      
+      x = -1:
+      
+      \sqrt{2(-1) + 3} = -1
+      
+      \sqrt{1} = -1
+      
+      1 \neq -1
+      
+      \therefore x = 3''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_7,
+      text : r'x = 3',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_7,
+      option0 : quizParagraphIdOption0_7,
+      option1 : quizParagraphIdOption1_7,
+      option2 : quizParagraphIdOption2_7,
+      option3 : quizParagraphIdOption3_7,
+      solution : quizParagraphIdSolution_7,
+      correctAnswer : quizParagraphIdSolution_7
+    );
+
+    final quizParagraphIdQuestion_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : r'\sqrt{3x + 4} = x + 2.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_8,
+      text : r'x = 0',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_8,
+      text : r'x = 0 or x = -1',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_8,
+      text : r'x = -1',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_8,
+      text : r'x = 1 or x = -1',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_8 = await ParagraphHelper.appendParagraphBlocks(db);
   }
 }

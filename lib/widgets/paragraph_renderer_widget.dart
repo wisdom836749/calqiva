@@ -85,6 +85,7 @@ class ParagraphRendererWidget extends StatelessWidget {
                 textStyle : TextStyle(
                   fontSize : (part.style['fontSize'] as num).toDouble(),
                   color : _getColor(part.style['color']),
+                  fontWeight : FontWeight.w600
                 ),
             ),
           );
