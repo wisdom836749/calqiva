@@ -382,8 +382,6 @@ class SurdsInBracketsSeed {
       db,
       paragraphId : paragraphId_3,
       text : '  The conjugate of a binomial surd is obtained by changing the sign between its two terms.\n\n',
-      isMath : false,
-      isImage : false,
       position : 2
     );
 
@@ -391,10 +389,8 @@ class SurdsInBracketsSeed {
       db,
       paragraphId : paragraphId_3,
       text : 'In simple words:\n',
-      isMath : false,
-      isImage : false,
       style : {
-        'color' : 'ember',
+        'color' : 'amber',
         'fontSize' : 16
       },
       position : 3
@@ -403,20 +399,7 @@ class SurdsInBracketsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_3,
-      text : '. ',
-      isMath : false,
-      isImage : false,
-      style : {
-        'fontSize' : 40,
-        'fontWeight' : 'w900'
-      },
-      position : 4
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_3,
-      text : 'If the binomial has a plus sign(+), change it to minus(-).\n\n',
+      text : '\u2022 If the binomial has a plus sign(+), change it to minus(-).\n\n',
       isMath : false,
       isImage : false,
       position : 5

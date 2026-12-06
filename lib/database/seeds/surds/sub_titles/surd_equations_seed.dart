@@ -1076,7 +1076,7 @@ class SurdEquationsSeed {
       
       x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
       
-      \therefore x = \frac{24 \pm \sqrt{(-24)^2 - 4(1)(76)}}{2}
+      \therefore x = \frac{-(-24) \pm \sqrt{(-24)^2 - 4(1)(76)}}{2}
       
       x = \frac{24 \pm \sqrt{576 - 304}}{2}
       
@@ -1163,7 +1163,7 @@ class SurdEquationsSeed {
       
       x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
       
-      \therefore x = \frac{250 \pm \sqrt{(-250)^2 - 4(9)(525)}}{2(9)}
+      \therefore x = \frac{-(-250) \pm \sqrt{(-250)^2 - 4(9)(525)}}{2(9)}
       
       x = \frac{250 \pm \sqrt{62500 - 18900}}{18}
       
@@ -1970,5 +1970,301 @@ class SurdEquationsSeed {
     );
 
     final quizParagraphIdSolution_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_8,
+      text : r'''\sqrt{3x + 4} = x + 2
+      
+      (\sqrt{3x + 4})^2 = (x + 2)^2
+      
+      3x + 4 = x^2 + 4x + 4
+      
+      0 = x^2 + 4x - 3x + 4 - 4
+      
+      x^2 + x = 0
+      
+      x(x + 1) = 0
+      
+      \therefore x = 0 or x = -1
+      
+      x = 0:
+      
+      \sqrt{3(0) + 4} = 0 + 2
+      
+      \sqrt{4} = 2
+      
+      2 = 2
+      
+      x = -1:
+      
+      \sqrt{3(-1) + 4} = -1 + 2
+      
+      \sqrt{1} = 1
+      
+      1 = 1
+      
+      \therefore x = 0 or x = -1''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_8,
+      text : r'x = 0 or x = -1',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_8,
+      option0 : quizParagraphIdOption0_8,
+      option1 : quizParagraphIdOption1_8,
+      option2 : quizParagraphIdOption2_8,
+      option3 : quizParagraphIdOption3_8,
+      solution : quizParagraphIdSolution_8,
+      correctAnswer : quizParagraphIdCorrectAnswer_8
+    );
+
+    final quizParagraphIdQuestion_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_9,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_9,
+      text : r'\sqrt{2x + 7} = x - 1.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_9,
+      text : r'x = 10 - \sqrt{2}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_9,
+      text : r'x = 2 - \sqrt{10}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_9,
+      text : r'x = 2 + \sqrt{10}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_9,
+      text : r'x = 10 + \sqrt{2}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_9,
+      text : r'''\sqrt{2x + 7} = x - 1
+      
+      (\sqrt{2x + 7})^2 = (x + 1)^2
+      
+      2x + 7 = x^2 - 2x + 1
+      
+      0 = x^2 - 2x - 2x + 1 - 7
+      
+      x^2 - 2x - 2x + 1 - 7 = 0
+      
+      x^2 - 4x - 6 = 0
+      
+      x = \frac{4 \pm \sqrt{16 + 24}}{2}
+      
+      x = \frac{4 \pm \sqrt{40}}{2}
+      
+      x = \frac{4 \pm 2\sqrt{10}}{2}
+      
+      x = 2 \pm \sqrt{10}
+      
+      \therefore x = 2 + \sqrt{10}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_9,
+      text : r'x = 2 + \sqrt{10}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_9,
+      option0 : quizParagraphIdOption0_9,
+      option1 : quizParagraphIdOption1_9,
+      option2 : quizParagraphIdOption2_9,
+      option3 : quizParagraphIdOption3_9,
+      solution : quizParagraphIdSolution_9,
+      correctAnswer : quizParagraphIdCorrectAnswer_9
+    );
+
+    final quizParagraphIdQuestion_10 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_10,
+      text : 'Solve: ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_10,
+      text : r'\sqrt{2x + 3} + \sqrt{x - 1} = 5.',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdOption0_10 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_10,
+      text : r'x = 71 - \sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_10 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_10,
+      text : r'x = 71 + 30\sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_10 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_10,
+      text : r'x = 71 + \sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_10 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_10,
+      text : r'x = 71 - 30\sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_10 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_10,
+      text : r'''\sqrt{2x + 3} + \sqrt{x - 1} = 5
+      
+      \sqrt{2x + 3} = 5 - \sqrt{x - 1}
+      
+      2x + 3 = (5 - \sqrt{x - 1})^2
+      
+      2x + 3 = 25 - 10\sqrt{x - 1} + x - 1
+      
+      2x + 3 = x + 24 - 10\sqrt{x - 1}
+      
+      2x - x + 3 - 24 = -10\sqrt{x - 1}
+      
+      x + 21 = -10\sqrt{x - 1}
+      
+      21 - x = 10\sqrt{x - 1}
+      
+      (21 - x)^2 = (10\sqrt{x - 1})^2
+      
+      441 - 42x + x^2 = 100(x - 1)
+      
+      441 - 42x + x^2 = 100x - 100
+      
+      x^2 - 42x - 100x + 441 + 100 = 0
+      
+      x^2 - 142x + 541 = 0
+      
+      x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+      
+      \therefore x = \frac{-(-142) \pm \sqrt{(-142)^2 - 4(1)(541)}}{2(1)}
+      
+      x = \frac{142 \pm \sqrt{20164 - 2164}}{2}
+      
+      x = \frac{142 \pm \sqrt{18000}}{2}
+      
+      x = \frac{142 \pm 60\sqrt{5}}{2}
+      
+      x = 71 \pm 30\sqrt{5}
+      
+      \therefore x = 71 - 30\sqrt{5}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_10 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_10,
+      text : r'x = 71 - 30\sqrt{5}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_10,
+      option0 : quizParagraphIdOption0_10,
+      option1 : quizParagraphIdOption1_10,
+      option2 : quizParagraphIdOption2_10,
+      option3 : quizParagraphIdOption3_10,
+      solution : quizParagraphIdSolution_10,
+      correctAnswer : quizParagraphIdCorrectAnswer_10
+    );
   }
 }
