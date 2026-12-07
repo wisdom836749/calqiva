@@ -400,20 +400,23 @@ class SurdsInBracketsSeed {
       db,
       paragraphId : paragraphId_3,
       text : '\u2022 If the binomial has a plus sign(+), change it to minus(-).\n\n',
-      isMath : false,
-      isImage : false,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_3,
+      text : '\u2022 If the binomial has a minus sign(-), change it to plus(+).\n\n',
       position : 5
     );
 
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_3,
-      text : '. ',
-      isMath : false,
-      isImage : false,
+      text : 'For example:',
       style : {
-        'fontSize' : 40,
-        'fontWeight' : 'w900'
+        'color' : 'amber',
+        'fontSize' : 16
       },
       position : 6
     );
@@ -421,32 +424,8 @@ class SurdsInBracketsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_3,
-      text : 'If the binomial has a minus sign(-), change it to plus(+).\n\n',
-      isMath : false,
-      isImage : false,
-      position : 7
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_3,
-      text : 'For example:',
-      isMath : false,
-      isImage : false,
-      style : {
-        'color' : 'amber',
-        'fontSize' : 16
-      },
-      position : 8
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_3,
       text : '\noriginal binomial: ',
-      isMath : false,
-      isImage : false,
-      position : 9
+      position : 7
     );
 
     await ParagraphHelper.appendTextPart(
@@ -454,17 +433,14 @@ class SurdsInBracketsSeed {
       paragraphId : paragraphId_3,
       text : r'\sqrt{a + b}',
       isMath : true,
-      isImage : false,
-      position : 10
+      position : 8
     );
 
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_3,
       text : '\nits conjugate: ',
-      isMath : false,
-      isImage : false,
-      position : 11
+      position : 9
     );
 
     await ParagraphHelper.appendTextPart(
@@ -472,17 +448,14 @@ class SurdsInBracketsSeed {
       paragraphId : paragraphId_3,
       text : r'\sqrt{a - b}',
       isMath : true,
-      isImage : false,
-      position : 12
+      position : 10
     );
 
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_3,
       text : '\n\noriginal binomial: ',
-      isMath : false,
-      isImage : false,
-      position : 13
+      position : 11
     );
 
     await ParagraphHelper.appendTextPart(
@@ -490,17 +463,14 @@ class SurdsInBracketsSeed {
       paragraphId : paragraphId_3,
       text : r'\sqrt{x - y}',
       isMath : true,
-      isImage : false,
-      position : 14
+      position : 12
     );
 
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_3,
       text : '\nits conjugate: ',
-      isMath : false,
-      isImage : false,
-      position : 15
+      position : 13
     );
 
     await ParagraphHelper.appendTextPart(
@@ -508,8 +478,7 @@ class SurdsInBracketsSeed {
       paragraphId : paragraphId_3,
       text : r'\sqrt{x + y}',
       isMath : true,
-      isImage : false,
-      position : 16
+      position : 14
     );
 
     final exampleLessonId_4 = await BlocksHelper.appendLesson(

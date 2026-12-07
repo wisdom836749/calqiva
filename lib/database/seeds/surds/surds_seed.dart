@@ -3,6 +3,7 @@ import '../../insert_helpers/topic_helper.dart';
 import 'sub_titles/introduction_of_surds_seed.dart';
 import 'sub_titles/operations_of_surds_seed.dart';
 import 'sub_titles/surds_in_brackets_seed.dart';
+import 'sub_titles/surd_equations_seed.dart';
 
 class SurdsSeed {
   static Future<void> seed(
@@ -25,6 +26,11 @@ class SurdsSeed {
     );
 
     await SurdsInBracketsSeed.seed(
+      db,
+      topicId : topicId
+    );
+
+    await SurdEquationsSeed.seed(
       db,
       topicId : topicId
     );

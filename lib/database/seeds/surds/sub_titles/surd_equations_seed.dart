@@ -56,8 +56,6 @@ class SurdEquationsSeed {
       db,
       paragraphId : paragraphId_1,
       text : '  When a surds appear in an equation containing an unknown such as ',
-      isMath : false,
-      isImage : false,
       position : 2
     );
 
@@ -113,23 +111,8 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : '. ',
-      isMath : false,
-      isImage : false,
-      style : {
-        'fontSize' : 40,
-        'fontWeight' : 'w900'
-      },
+      text : '\u2022 Unknown outside the square root:\n',
       position : 8
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_1,
-      text : 'Unknown outside the square root.\n\n',
-      isMath : false,
-      isImage : false,
-      position : 9
     );
 
     await ParagraphHelper.appendTextPart(
@@ -137,6 +120,14 @@ class SurdEquationsSeed {
       paragraphId : paragraphId_1,
       text : r'x + \sqrt{5} = 9',
       isMath : true,
+      position : 9
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_1,
+      text : '\n  This type can often be solved using ordinary algebraic operations.\n\n',
+      isMath : false,
       isImage : false,
       position : 10
     );
@@ -144,32 +135,8 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : '  This type can often be solved using ordinary algebraic operations.\n\n',
-      isMath : false,
-      isImage : false,
+      text : '\u2022 Unknown inside the square root:\n',
       position : 11
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_1,
-      text : '. ',
-      isMath : false,
-      isImage : false,
-      style : {
-        'fontSize' : 40,
-        'fontWeight' : 'w900'
-      },
-      position : 12
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_1,
-      text : 'Unknown inside the square root.\n\n',
-      isMath : false,
-      isImage : false,
-      position : 13
     );
 
     await ParagraphHelper.appendTextPart(
@@ -178,25 +145,23 @@ class SurdEquationsSeed {
       text : r'\sqrt{x + 5} = 4',
       isMath : true,
       isImage : false,
-      position : 14
+      position : 12
     );
 
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : '  This type usually requires squaring both side to remove the square root.\n\n',
+      text : '\n  This type usually requires squaring both side to remove the square root.\n\n',
       isMath : false,
       isImage : false,
-      position : 15
+      position : 13
     );
 
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
       text : '  Now that we understand what surd equation are and can recongnise their different forms, we can learn how to solve simple equation involving surds using algbraic operations.',
-      isMath : false,
-      isImage : false,
-      position : 16
+      position : 14
     );
 
     final headingLessonId_2 = await BlocksHelper.appendLesson(
@@ -280,9 +245,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_2,
-      text : r'''3
-      
-      ''',
+      text : '3\n\n',
       isMath : true,
       position : 7
     );
@@ -498,6 +461,7 @@ class SurdEquationsSeed {
       db,
       paragraphId : exampleParagraphIdAnswer_3,
       text : r'x = \frac{5}{2}',
+      isMath : true,
       position : 1
     );
 
@@ -794,7 +758,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_5,
-      text : '  Therefore, an equation obtained after squaring may have additional possible solution. To identify extraneous solution, we use a method called substitution, which means putting each possible answer back into the original equation to see whether it make the equation true.',
+      text : '\n\n  Therefore, an equation obtained after squaring may have additional possible solution. To identify extraneous solution, we use a method called substitution, which means putting each possible answer back into the original equation to see whether it make the equation true.',
       position : 9
     );
 
@@ -898,7 +862,7 @@ class SurdEquationsSeed {
       
       (x - 1)(x - 2) = 0
       
-      x = 1 or x = 2
+      \therefore x = 1 \text{ or } x = 2
       
       x = 1:
       
@@ -916,7 +880,7 @@ class SurdEquationsSeed {
       
       4 = 4
       
-      \therefore x = 1 or x = 2''',
+      \therefore x = 1 \text{ or } x = 2''',
       isMath : true,
       position : 1
     );
@@ -926,7 +890,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_6,
-      text : r'x = 1 or x = 2',
+      text : r'x = 1 \text{ or } x = 2',
       isMath : true,
       position : 1
     );
@@ -981,7 +945,7 @@ class SurdEquationsSeed {
       
       x(x - 9) = 0
       
-      \therefore x = 0 or x = 9
+      \therefore x = 0 \text{ or } x = 9
       
       x = 0: 
       
@@ -1825,7 +1789,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : quizParagraphIdOption1_7,
-      text : r'x = 3 0r x = -1',
+      text : r'x = 3 \text{ or } x = -1',
       isMath : true,
       position : 1
     );
@@ -1867,7 +1831,7 @@ class SurdEquationsSeed {
       
       (x - 3)(x + 1) = 0
       
-      \therefore x = 3 or x = -1
+      \therefore x = 3 \text{ or } x = -1
       
       x = 3:
       
@@ -1944,7 +1908,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : quizParagraphIdOption1_8,
-      text : r'x = 0 or x = -1',
+      text : r'x = 0 \text{ or } x = -1',
       isMath : true,
       position : 1
     );
@@ -1964,7 +1928,7 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : quizParagraphIdOption3_8,
-      text : r'x = 1 or x = -1',
+      text : r'x = 1 \text{ or } x = -1',
       isMath : true,
       position : 1
     );
@@ -1986,7 +1950,7 @@ class SurdEquationsSeed {
       
       x(x + 1) = 0
       
-      \therefore x = 0 or x = -1
+      \therefore x = 0 \text{ or } x = -1
       
       x = 0:
       
@@ -2004,7 +1968,7 @@ class SurdEquationsSeed {
       
       1 = 1
       
-      \therefore x = 0 or x = -1''',
+      \therefore x = 0 \text{ or } x = -1''',
       isMath : true,
       position : 1
     );

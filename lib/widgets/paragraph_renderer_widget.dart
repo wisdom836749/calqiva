@@ -74,7 +74,7 @@ class ParagraphRendererWidget extends StatelessWidget {
         crossAxisAlignment : CrossAxisAlignment.start,
         children : lines.map((line){
           if (line.trim().isEmpty) {
-            return const SizedBox(height : 12);
+            return const SizedBox(height : 16);
           }
 
           return SingleChildScrollView(
