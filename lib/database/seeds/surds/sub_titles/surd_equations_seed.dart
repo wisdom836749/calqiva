@@ -238,16 +238,8 @@ class SurdEquationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_2,
-      text : '\n\ndivide both by ',
+      text : '\n\ndivide both by 3\n\n',
       position : 6
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_2,
-      text : '3\n\n',
-      isMath : true,
-      position : 7
     );
 
     await ParagraphHelper.appendTextPart(
@@ -255,7 +247,7 @@ class SurdEquationsSeed {
       paragraphId : paragraphId_2,
       text : r'x = \frac{10 - \sqrt{2}}{3}',
       isMath : true,
-      position : 8
+      position : 7
     );
 
     final messageLessonId_1 = await BlocksHelper.appendLesson(
