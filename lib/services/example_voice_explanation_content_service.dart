@@ -6,17 +6,17 @@ class ExampleVoiceExplanationContent {
   final String question;
   final String solution;
   final String answer;
-  final List<String> questionImage;
-  final List<String> solutionImage;
-  final List<String> answerImage;
+  final List<String>? questionImages;
+  final List<String>? solutionImages;
+  final List<String>? answerImages;
 
   const ExampleVoiceExplanationContent({
     required this.question,
     required this.solution,
     required this.answer,
-    required this.questionImage,
-    required this.solutionImage,
-    required this.answerImage
+    this.questionImages,
+    this.solutionImages,
+    this.answerImages
   });
 }
 
@@ -27,7 +27,7 @@ class ExampleVoiceExplanationContentService {
       example.solution == null ||
       example.answer == null
     ) {
-      throw StateError('Example not found');
+      throw StateError('Example info not complate');
     }
 
     final question = example.question!;
@@ -38,9 +38,9 @@ class ExampleVoiceExplanationContentService {
       question : ParagraphToTextService.convert(question),
       solution : ParagraphToTextService.convert(solution),
       answer : ParagraphToTextService.convert(answer),
-      questionImage : ParagraphImageService.convert(question),
-      solutionImage : ParagraphImageService.convert(solution),
-      answerImage : ParagraphImageService.convert(answer)
+      questionImages : ParagraphImageService.convert(question),
+      solutionImages : ParagraphImageService.convert(solution),
+      answerImages : ParagraphImageService.convert(answer)
     );
   }
 }

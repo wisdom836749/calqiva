@@ -43,7 +43,7 @@ class MenuScreen extends StatelessWidget {
 
                   child : Center(
                     child : Text(
-                      "Lesson",
+                      "Lessons",
                       style : TextStyle(
                         fontWeight : FontWeight.w900,
                         fontSize : 28,
