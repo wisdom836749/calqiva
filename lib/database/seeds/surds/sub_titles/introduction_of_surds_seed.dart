@@ -167,7 +167,7 @@ class IntroductionOfSurdsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : 'For example:\n\n',
+      text : 'For example:\n',
       isMath : false,
       isImage : false,
       position : 14,
