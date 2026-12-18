@@ -295,7 +295,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_2,
-      text : 'Here, ',
+      text : '\n\nHere, ',
       position : 21
     );
 
@@ -335,5 +335,346 @@ class SurdsInGeometryAndApplicationsSeed {
       text : 'Triangle\n',
       position : 26
     );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : 'surd_4_triangle_formula.png',
+      isImage : true,
+      position : 27
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : '\nP = ',
+      position : 28
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : r'a + c + b',
+      isMath : true,
+      position : 29
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : '\n\nHere, ',
+      position : 30
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : r'a, b, c',
+      isMath : true,
+      position : 31
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : ' are the triangle sides.',
+      position : 32
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : '\n\nA = ',
+      position : 33
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : r'\frac{1}{2}bh',
+      isMath : true,
+      position : 34
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : '\n\nHere, ',
+      position : 35
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : r'b',
+      isMath : true,
+      position : 36
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : ' is base and ',
+      position : 37
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : r'h',
+      isMath : true,
+      position : 38
+    );
+    
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_2,
+      text : ' is perpendicular height.',
+      position : 39
+    );
+
+    final exampleLessonId_1 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 5
+    );
+
+    final exampleParagraphIdQuestion_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_1,
+      text : '  A rectangle has a length of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_1,
+      text : r'3\sqrt{2}cm',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_1,
+      text : ' and a width of ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_1,
+      text : r'5\sqrt{3}cm.',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_1,
+      text : ' Find the area.',
+      position : 5
+    );
+
+    final exampleParagraphIdSolution_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_1,
+      text : r'''A = lw
+      
+      \therefore A = (3\sqrt{2})(5\sqrt{3})
+      
+      A = 8\sqrt{6}cm^2''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_1,
+      text : r'8\sqrt{6}cm^2',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_1,
+      title : 'Example 1',
+      paragraphQuestion : exampleParagraphIdQuestion_1,
+      paragraphSolution : exampleParagraphIdSolution_1,
+      paragraphAnswer : exampleParagraphIdAnswer_1
+    );
+
+    final exampleLessonId_2 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 6
+    );
+
+    final exampleParagraphIdQuestion_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_2,
+      text : '  A triangle has sides measuring ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_2,
+      text : r'2\sqrt{3}cm, 3\sqrt{3}cm',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_2,
+      text : ' and ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_2,
+      text : r'4\sqrt{3}cm.',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_2,
+      text : ' Find its perimeter.',
+      position : 5
+    );
+
+    final exampleParagraphIdSolution_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_2,
+      text : r'''p = a + b + c
+      
+      \therefore p = 2\sqrt{3} + 3\sqrt{3} + 4\sqrt{3}
+      
+      p = (2 + 3 + 4)\sqrt{3}
+      
+      p = 9\sqrt{3}cm''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_2,
+      text : r'9\sqrt{3}cm',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_2,
+      title : 'Example 2',
+      paragraphQuestion : exampleParagraphIdQuestion_2,
+      paragraphSolution : exampleParagraphIdSolution_2,
+      paragraphAnswer : exampleParagraphIdAnswer_2
+    );
+
+    final exampleLessonId_3 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 7
+    );
+
+    final exampleParagraphIdQuestion_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_3,
+      text : '  The perimeter of a square is ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_3,
+      text : r'20\sqrt{2}cm.',
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_3,
+      text : ' Find its area.',
+      position : 3
+    );
+
+    final exampleParagraphIdSolution_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_3,
+      text : r'''P = 4a
+      
+      \therefore 20\sqrt{2} = 4a
+      
+      a = \frac{20\sqrt{2}}{4}
+      
+      a = 5\sqrt{2}
+      
+      A = a^2
+      
+      \therefore A = (5\sqrt{2})^2
+      
+      A = 25 \times 2
+      
+      A = 50cm^2''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_3,
+      text : r'50cm^2',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_3,
+      title : 'Example 3',
+      paragraphQuestion : exampleParagraphIdQuestion_3,
+      paragraphSolution : exampleParagraphIdSolution_3,
+      paragraphAnswer : exampleParagraphIdAnswer_3
+    );
+
+    final messageLessonId_1 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'tip',
+      position : 8
+    );
+
+    final messageParagraphIdContext_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart()
   }
 }
