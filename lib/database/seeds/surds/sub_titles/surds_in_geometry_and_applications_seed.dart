@@ -675,6 +675,178 @@ class SurdsInGeometryAndApplicationsSeed {
 
     final messageParagraphIdContext_1 = await ParagraphHelper.appendParagraphBlocks(db);
 
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : messageParagraphIdContext_1,
+      text : '  Perimeter usually involves adding lengths, while area usually involves multiplying lengths. When those lengths contain surds, apply the normal surd rules during the calculation. Understanding this difference make these question much easier.',
+      position : 1
+    );
+
+    await BlocksHelper.appendMessageBlock(
+      db,
+      blockId : messageLessonId_1,
+      type : 'tip',
+      paragraphContext : messageParagraphIdContext_1
+    );
+
+    final headingLessonId_3 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'heading',
+      position : 9
+    );
+
+    await BlocksHelper.appendHeadingBlock(
+      db,
+      blockId : headingLessonId_3,
+      heading : 'Word Problems That Lead To Surd Expressions'
+    );
+
+    final paragraphLessonId_3 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'paragraph',
+      position : 10
+    );
+
+    final paragraphId_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendParagraphLink(
+      db,
+      blockId : paragraphLessonId_3,
+      paragraphId : paragraphId_3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_3,
+      text : '  Now that we understand how perimeter and area work with surds, we can apply them to ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_3,
+      text : 'word problems',
+      style : {
+        'color' : 'amber',
+        'fontWeight' : 16
+      },
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_3,
+      text : '.\n\n',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_3,
+      text : '  A word problem does not always give you a surd directly. sometimes, you must first use the information in the question to form a mathematical expression that produces a surd.',
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_3,
+      text : '  In other words, you must understand the situation, identify what is required and choose the appropriate formula.',
+      position : 5
+    );
+
+    final exampleLessonId_4 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 11
+    );
+
+    final exampleParagraphIdQuestion_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_4,
+      text : ' A triangle plot has a base of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_4,
+      text : r'6\sqrt{3}m',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_4,
+      text : ' and a perpendicular height of ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_4,
+      text : r'4\sqrt{3}m',
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_4,
+      text : '. Find its area in surd form.',
+      position : 5
+    );
+
+    final exampleParagraphIdSolution_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_4,
+      text : r'''A = \frac{1}{2}bh
+      
+      A = \frac{1}{2}(6\sqrt{3})(4\sqrt{3})
+      
+      A = \frac{1}{2}(24 \times 3)
+      
+      A = \frac{1}{2}(72)
+      
+      A = 36m^2''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_4,
+      text : r'36m^2',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_4,
+      title : 'Example 1',
+      paragraphQuestion : exampleParagraphIdQuestion_4,
+      paragraphSolution : exampleParagraphIdSolution_4,
+      paragraphAnswer : exampleParagraphIdAnswer_4
+    );
+
+    final exampleLessonId_5 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 12
+    );
+
+    final exampleParagraphIdQuestion_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
     await ParagraphHelper.appendTextPart()
   }
 }
