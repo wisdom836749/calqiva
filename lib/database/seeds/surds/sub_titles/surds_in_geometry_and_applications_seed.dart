@@ -847,6 +847,254 @@ class SurdsInGeometryAndApplicationsSeed {
 
     final exampleParagraphIdQuestion_5 = await ParagraphHelper.appendParagraphBlocks(db);
 
-    await ParagraphHelper.appendTextPart()
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_5,
+      text : '  A rectangular field has a length of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_5,
+      text : r'5\sqrt{2}m',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_5,
+      text : ' and a width of ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_5,
+      text : r'3\sqrt{2}m',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_5,
+      text : '. Find its perimeter in surd form.',
+      position : 5
+    );
+
+    final exampleParagraphIdSolution_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_5,
+      text : r'''P = 2(l + w)
+      
+      \therefore P = 2(5\sqrt{2} + 3\sqrt{2})
+      
+      P = 2(8\sqrt{2})
+      
+      P = 16\sqrt{2}m''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_5,
+      text : r'16\sqrt{2}m',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_5,
+      title : 'Example 2',
+      paragraphQuestion : exampleParagraphIdQuestion_5,
+      paragraphSolution : exampleParagraphIdSolution_5,
+      paragraphAnswer : exampleParagraphIdAnswer_5
+    );
+
+    final headingLessonId_4 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'heading',
+      position : 13
+    );
+
+    await BlocksHelper.appendHeadingBlock(
+      db,
+      blockId : headingLessonId_4,
+      heading : 'Surds In Length And Distances'
+    );
+
+    final paragraphLessonId_4 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'paragraph',
+      position : 14
+    );
+
+    final paragraphId_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendParagraphLink(
+      db,
+      blockId : paragraphLessonId_4,
+      paragraphId : paragraphId_4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : '  Lengths and distances are important application of surds.',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : 'For example:\n',
+      style : {
+        'color' : 'amber',
+        'fontSize' : 16
+      },
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : 'assets/images/surds_4_diagonal_rectangular_formula.png',
+      isImage : true,
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : '\n  Imagine a rectangular field, you know its length and width, but you want to calculate the shortest straight line distance from one corner to the opposite corner. That distance is called the diagonal and it can be calculated using ',
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : 'pythagoras theorem',
+      style : {
+        'color' : 'amber',
+        'fontSize' : 16
+      },
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : '.\n\n',
+      position : 6
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : '  pythagoras theorem is one of the must important mathematical tools for solving geometry problems involving surds.',
+      position : 7
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : '  It state that, the square of the longest side(hypotenuse) is equal to the sum of the square of the other two sides.\n',
+      position : 8
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : 'assets/images/surds_4_pythagoras_theorem_formula.png',
+      isImage : true,
+      position : 9
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text: '\nFormula: ',
+      position : 10
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_4,
+      text : r'c^2 = a^2 + b^2',
+      isMath : true,
+      position : 11
+    );
+
+    final exampleLessonId_6 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 15
+    );
+
+    final exampleParagraphIdQuestion_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : '  A rectangle field is ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : r'9m',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : ' long and ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : r'7m',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : ' wide. Find its diagonal in simplest surd form.',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_6,
+      text : 'assets/images/surds_4_surd_in_lengths_and_distances_example_1_question.png',
+      isImage : true,
+      position : 6
+    );
+
+    final exampleParagraphIdSolution_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_6,
+      text : r''''''
+    )
   }
 }
