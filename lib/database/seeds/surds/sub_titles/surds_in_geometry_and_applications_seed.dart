@@ -498,7 +498,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_1,
-      text : r'8\sqrt{6}cm^2',
+      text : r'A = 8\sqrt{6}cm^2',
       isMath : true,
       position : 1
     );
@@ -579,7 +579,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_2,
-      text : r'9\sqrt{3}cm',
+      text : r'P = 9\sqrt{3}cm',
       isMath : true,
       position : 1
     );
@@ -652,7 +652,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_3,
-      text : r'50cm^2',
+      text : r'A = 50cm^2',
       isMath : true,
       position : 1
     );
@@ -824,7 +824,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_4,
-      text : r'36m^2',
+      text : r'A = 36m^2',
       isMath : true,
       position : 1
     );
@@ -905,7 +905,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_5,
-      text : r'16\sqrt{2}m',
+      text : r'P = 16\sqrt{2}m',
       isMath : true,
       position : 1
     );
@@ -1077,7 +1077,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_6,
-      text : ' wide. Find its diagonal in simplest surd form.',
+      text : ' wide. Find its diagonal in simplest surd form.\n',
       position : 5
     );
 
@@ -1094,7 +1094,302 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdSolution_6,
-      text : r''''''
-    )
+      text : r'''AC^2 = AB^2 + BC^2
+      
+      AC^2 = 9^2 + 7^2
+      
+      AC^2 = 81 + 49
+      
+      AC^2 = 130
+      
+      \sqrt{AC^2} = \sqrt{130}
+      
+      AC = \sqrt{130}m''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_6,
+      text : r'AC = \sqrt{130}m',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_6,
+      title : 'Example 1',
+      paragraphQuestion : exampleParagraphIdAnswer_6,
+      paragraphSolution : exampleParagraphIdSolution_6,
+      paragraphAnswer : exampleParagraphIdAnswer_6
+    );
+
+    final exampleLessonId_7 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 17
+    );
+
+    final exampleParagraphIdQuestion_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : '  Find the exact distance between ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : r'A(-2, 3)',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : ' and ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : r'B(4, 6)',
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : ' of a trangle.\n',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_7,
+      text : 'assets/images/surds_4_surd_in_lengths_and_distances_example_2_question.png',
+      isImage : true,
+      position : 6
+    );
+
+    final exampleParagraphIdSolution_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_7,
+      text : 'assets/images/surds_4_surd_in_lengths_and_distances_example_2_solution.png',
+      isImage : true,
+      position : 1
+    );
+    
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_7,
+      text : '\n',
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_7,
+      text : r'''\text{point } A = (-2, 3)
+      
+      \text{point } B = (4, 6)
+      
+      AC = 4 - (-2) = 4 + 2 = 6
+      
+      BC = 6 - 3 = 3
+      
+      AB^2 = AC^2 + BC^2
+      
+      \therefore AB^2 = 6^2 + 3^2
+      
+      AB^2 = 36 + 9
+      
+      AB^2 = 45
+      
+      \sqrt{AB^2} = \sqrt{45}
+      
+      AB = \sqrt{45}
+      
+      AB = 3\sqrt{5}units''',
+      isMath : true,
+      position : 3
+    );
+
+    final exampleParagraphIdAnswer_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_7,
+      text  : r'AB = 3\sqrt{5}units',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_7,
+      title : 'Example 2',
+      paragraphQuestion : exampleParagraphIdQuestion_7,
+      paragraphSolution : exampleParagraphIdSolution_7,
+      paragraphAnswer : exampleParagraphIdAnswer_7
+    );
+
+    final headingLessonId_5 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'heading',
+      position : 18
+    );
+
+    await BlocksHelper.appendHeadingBlock(
+      db,
+      blockId : headingLessonId_5,
+      heading : 'Interpreting Exact Answers And Approximate Decimal Values'
+    );
+
+    final paragraphLessonId_5 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'paragraph',
+      position : 19
+    );
+
+    final paragraphId_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendParagraphLink(
+      db,
+      blockId : paragraphLessonId_5,
+      paragraphId : paragraphId_5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '  When solving geometry problems, you may be asked for an exact answer or an approximate answer.\n\n',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '\u2022 Exact answers:\n',
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '  An exact answer is the value written without rounding.\n',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : 'For example:\n',
+      style : {
+        'color' : 'amber',
+        'fontSize' : 16
+      },
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : r'\sqrt{2}, 3\sqrt{5}, \sqrt{13}',
+      isMath : true,
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '\n\n\u2022  Approximate decimal answers:\n',
+      position : 6
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '  An approximate answer is the decimal valve of a number, usually rounded to a specifield number of decimal places.\n',
+      position : 7
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : 'For example:\n',
+      style : {
+        'color' : 'amber',
+        'fontSize' : 16
+      },
+      position : 8
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : r'\sqrt{2} \approx 1.4142',
+      isMath : true,
+      position : 9
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : '\n  The symbol ',
+      position : 10
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : r'\approx',
+      isMath : true,
+      position : 11
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : paragraphId_5,
+      text : ' means approximately equal to.',
+      position : 12
+    );
+
+    final exampleLessonId_8 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 20
+    );
+
+    final exampleParagraphIdQuestion_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_8,
+      text : '  A square has a side Length of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_8,
+      text : r'2\sqrt{3}cm.',
+      isMath : true,
+      position : 2
+    );
   }
 }
