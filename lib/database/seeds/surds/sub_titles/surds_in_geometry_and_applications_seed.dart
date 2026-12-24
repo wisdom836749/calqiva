@@ -452,7 +452,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_1,
-      text : r'3\sqrt{2}cm',
+      text : r'3\sqrt{2} \text{ cm}',
       isMath : true,
       position : 2
     );
@@ -467,7 +467,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_1,
-      text : r'5\sqrt{3}cm.',
+      text : r'5\sqrt{3} \text{ cm}.',
       isMath : true,
       position : 4
     );
@@ -488,7 +488,7 @@ class SurdsInGeometryAndApplicationsSeed {
       
       \therefore A = (3\sqrt{2})(5\sqrt{3})
       
-      A = 8\sqrt{6}cm^2''',
+      A = 8\sqrt{6} \text{ cm}^2''',
       isMath : true,
       position : 1
     );
@@ -498,7 +498,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_1,
-      text : r'A = 8\sqrt{6}cm^2',
+      text : r'A = 8\sqrt{6} \text{ cm}^2',
       isMath : true,
       position : 1
     );
@@ -531,7 +531,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_2,
-      text : r'2\sqrt{3}cm, 3\sqrt{3}cm',
+      text : r'2\sqrt{3} \text{ cm}, 3\sqrt{3} \text{ cm}',
       isMath : true,
       position : 2
     );
@@ -546,7 +546,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_2,
-      text : r'4\sqrt{3}cm.',
+      text : r'4\sqrt{3} \text{ cm}.',
       isMath : true,
       position : 4
     );
@@ -569,7 +569,7 @@ class SurdsInGeometryAndApplicationsSeed {
       
       p = (2 + 3 + 4)\sqrt{3}
       
-      p = 9\sqrt{3}cm''',
+      p = 9\sqrt{3} \text{ cm}''',
       isMath : true,
       position : 1
     );
@@ -579,7 +579,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_2,
-      text : r'P = 9\sqrt{3}cm',
+      text : r'P = 9\sqrt{3} \text{ cm}',
       isMath : true,
       position : 1
     );
@@ -612,7 +612,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_3,
-      text : r'20\sqrt{2}cm.',
+      text : r'20\sqrt{2} \text{ cm}.',
       position : 2
     );
 
@@ -642,7 +642,7 @@ class SurdsInGeometryAndApplicationsSeed {
       
       A = 25 \times 2
       
-      A = 50cm^2''',
+      A = 50 \text{ cm}^2''',
       isMath : true,
       position : 1
     );
@@ -652,7 +652,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_3,
-      text : r'A = 50cm^2',
+      text : r'A = 50 \text{ cm}^2',
       isMath : true,
       position : 1
     );
@@ -775,7 +775,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_4,
-      text : r'6\sqrt{3}m',
+      text : r'6\sqrt{3} \text{ m}',
       isMath : true,
       position : 2
     );
@@ -790,7 +790,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_4,
-      text : r'4\sqrt{3}m',
+      text : r'4\sqrt{3} \text{ m}',
       position : 4
     );
 
@@ -814,7 +814,7 @@ class SurdsInGeometryAndApplicationsSeed {
       
       A = \frac{1}{2}(72)
       
-      A = 36m^2''',
+      A = 36 \text{ m}^2''',
       isMath : true,
       position : 1
     );
@@ -824,7 +824,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_4,
-      text : r'A = 36m^2',
+      text : r'A = 36 \text{ m}^2',
       isMath : true,
       position : 1
     );
@@ -857,7 +857,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_5,
-      text : r'5\sqrt{2}m',
+      text : r'5\sqrt{2} \text{ m}',
       isMath : true,
       position : 2
     );
@@ -872,7 +872,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_5,
-      text : r'3\sqrt{2}m',
+      text : r'3\sqrt{2} \text{ m}',
       isMath : true,
       position : 4
     );
@@ -895,7 +895,7 @@ class SurdsInGeometryAndApplicationsSeed {
       
       P = 2(8\sqrt{2})
       
-      P = 16\sqrt{2}m''',
+      P = 16\sqrt{2} \text{ m}''',
       isMath : true,
       position : 1
     );
@@ -905,7 +905,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_5,
-      text : r'P = 16\sqrt{2}m',
+      text : r'P = 16\sqrt{2} \text{ m}',
       isMath : true,
       position : 1
     );
@@ -1054,7 +1054,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_6,
-      text : r'9m',
+      text : r'9 \text{ m}',
       isMath : true,
       position : 2
     );
@@ -1069,7 +1069,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_6,
-      text : r'7m',
+      text : r'7 \text{ m}',
       isMath : true,
       position : 4
     );
@@ -1104,7 +1104,7 @@ class SurdsInGeometryAndApplicationsSeed {
       
       \sqrt{AC^2} = \sqrt{130}
       
-      AC = \sqrt{130}m''',
+      AC = \sqrt{130} \text{ m}''',
       isMath : true,
       position : 1
     );
@@ -1114,7 +1114,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_6,
-      text : r'AC = \sqrt{130}m',
+      text : r'AC = \sqrt{130} \text{ m}',
       isMath : true,
       position : 1
     );
@@ -1221,7 +1221,7 @@ class SurdsInGeometryAndApplicationsSeed {
       
       AB = \sqrt{45}
       
-      AB = 3\sqrt{5}units''',
+      AB = 3\sqrt{5} \text{ units}''',
       isMath : true,
       position : 3
     );
@@ -1231,7 +1231,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdAnswer_7,
-      text  : r'AB = 3\sqrt{5}units',
+      text  : r'AB = 3\sqrt{5} \text{ units}',
       isMath : true,
       position : 1
     );
@@ -1387,9 +1387,212 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_8,
-      text : r'2\sqrt{3}cm.',
+      text : r'2\sqrt{3} \text{ cm}.',
       isMath : true,
       position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_8,
+      text : ' Find exact primeter and approximate primeter to ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_8,
+      text : r'2',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_8,
+      text : ' decimal places.',
+      position : 5
+    );
+
+    final exampleParagraphIdSolution_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_8,
+      text : r'''\text{Exact answer:}
+      
+      P = 4s
+      
+      \therefore P = 4(2\sqrt{2})
+      
+      P = 8\sqrt{3} \text{ cm}
+      
+      \text{Approximate decimal answer:}
+      
+      \sqrt{3} \approx 1.73205080
+      
+      \therefore P = 8\sqrt{3}
+      
+      P \approx 8 \times 1.73205080
+      
+      P \approx 13.8564064
+      
+      P \approx 13.86 \text{ cm}''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_8,
+      text : r'''\text{Exact answer: } P = 8\sqrt{3} \text{ cm}
+      
+      \text{Approximate decimal answer: } P \approx 13.86 \text{ cm}''',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_8,
+      title : 'Example 1',
+      paragraphQuestion : exampleParagraphIdQuestion_8,
+      paragraphSolution : exampleParagraphIdSolution_8,
+      paragraphAnswer : exampleParagraphIdAnswer_8
+    );
+
+    final exampleLessonId_9 = await BlocksHelper.appendLesson(
+      db,
+      subTopicId : subTopicId,
+      blockType : 'example',
+      position : 21
+    );
+
+    final exampleParagraphIdQuestion_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : '  A rectangle has a length of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : r'6\text{ cm}',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : ' and a width of ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : r'4\text{ cm}.',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : ' Calculate its diagonal:\n',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : '\u2022 Give your answer in exact form.\n',
+      position : 6
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : '\u2022 Approximate your correct answer to ',
+      position : 7
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : r'2',
+      isMath : true,
+      position : 8
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdQuestion_9,
+      text : ' decimal places.',
+      position : 9
+    );
+
+    final exampleParagraphIdSolution_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdSolution_9,
+      text : r'''\text{Exact answer:}
+      
+      d^2 = a^2 + b^2
+      
+      \therefore d^2 = 6^2 + 4^2
+      
+      d^2 = 36 + 16
+      
+      d^2 = 52
+      
+      \sqrt{d^2} = \sqrt{52}
+      
+      d = \sqrt{52}
+      
+      d = 2\sqrt{13} \text{ cm}
+      
+      \text{Approximate decimal answer:}
+      
+      \sqrt{3} \approx 3.60555127
+      
+      \therefore d = 2\sqrt{13}
+      
+      d \approx 2 \times 3.60555127
+      
+      d \approx 7.21110254
+      
+      d \approx 7.21 \text{ cm}''',
+      isMath : true,
+      position : 1
+    );
+
+    final exampleParagraphIdAnswer_9 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : exampleParagraphIdAnswer_9,
+      text : r'''\text{Exact answer: } d = 2\sqrt{13} \text{ cm}
+      
+      \text{Approximate decimal answer: } d \approx 7.21 \text{ cm}''',
+      isMath : true,
+      position : 1
+    );
+
+    await BlocksHelper.appendExampleBlock(
+      db,
+      blockId : exampleLessonId_9,
+      title : 'Example 2',
+      paragraphQuestion : exampleParagraphIdQuestion_9,
+      paragraphSolution : exampleParagraphIdSolution_9,
+      paragraphAnswer : exampleParagraphIdAnswer_9
     );
   }
 }
