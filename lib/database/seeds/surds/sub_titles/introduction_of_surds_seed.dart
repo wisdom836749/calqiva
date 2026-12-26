@@ -1637,7 +1637,7 @@ class IntroductionOfSurdsSeed {
       position : 1
     );
 
-    QuizHelper.appendQuiz(
+    await QuizHelper.appendQuiz(
       db,
       subTopicId : subTopicId,
       question : quizParagraphIdQuestion_7,

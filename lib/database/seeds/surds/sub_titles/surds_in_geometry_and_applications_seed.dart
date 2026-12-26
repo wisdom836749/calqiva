@@ -1387,7 +1387,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : exampleParagraphIdQuestion_8,
-      text : r'2\sqrt{3} \text{ cm}.',
+      text : r'2\sqrt{3} \text{ cm} .',
       isMath : true,
       position : 2
     );
@@ -1433,11 +1433,11 @@ class SurdsInGeometryAndApplicationsSeed {
       
       \therefore P = 8\sqrt{3}
       
-      P \approx 8 \times 1.73205080
+      P = 8\sqrt{3} \approx 8 \times 1.73205080
       
-      P \approx 13.8564064
+      P =8\sqrt{3} \approx 13.8564064
       
-      P \approx 13.86 \text{ cm}''',
+      P = 13.86 \text{ cm}''',
       isMath : true,
       position : 1
     );
@@ -1449,7 +1449,7 @@ class SurdsInGeometryAndApplicationsSeed {
       paragraphId : exampleParagraphIdAnswer_8,
       text : r'''\text{Exact answer: } P = 8\sqrt{3} \text{ cm}
       
-      \text{Approximate decimal answer: } P \approx 13.86 \text{ cm}''',
+      \text{Approximate decimal answer: } P = 13.86 \text{ cm}''',
       isMath : true,
       position : 1
     );
@@ -1565,11 +1565,11 @@ class SurdsInGeometryAndApplicationsSeed {
       
       \therefore d = 2\sqrt{13}
       
-      d \approx 2 \times 3.60555127
+      d = 2\sqrt{13} \approx 2 \times 3.60555127
       
-      d \approx 7.21110254
+      d = 2\sqrt{13} \approx 7.21110254
       
-      d \approx 7.21 \text{ cm}''',
+      d = 7.21 \text{ cm}''',
       isMath : true,
       position : 1
     );
@@ -1581,7 +1581,7 @@ class SurdsInGeometryAndApplicationsSeed {
       paragraphId : exampleParagraphIdAnswer_9,
       text : r'''\text{Exact answer: } d = 2\sqrt{13} \text{ cm}
       
-      \text{Approximate decimal answer: } d \approx 7.21 \text{ cm}''',
+      \text{Approximate decimal answer: } d = 7.21 \text{ cm}''',
       isMath : true,
       position : 1
     );
@@ -1594,5 +1594,674 @@ class SurdsInGeometryAndApplicationsSeed {
       paragraphSolution : exampleParagraphIdSolution_9,
       paragraphAnswer : exampleParagraphIdAnswer_9
     );
+
+    final quizParagraphIdQuestion_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_1,
+      text : '  A rectangular garden has a length ;of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_1,
+      text : r'4\sqrt{6} \text{ m}',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_1,
+      text : ' and a width of ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_1,
+      text : r'3\sqrt{2} \text{ m}.',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_1,
+      text : ' Calculate its area in its simplest surd form.',
+      position : 5
+    );
+
+    final quizParagraphIdOption0_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_1,
+      text : r'A = 2\sqrt{3} \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_1,
+      text : r'A = 24\sqrt{3} \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_1,
+      text : r'A = 12\sqrt{3} \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_1,
+      text : r'A = \sqrt{3} \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_1,
+      text : r'''A = l \times w
+      
+      \therefore A = 4\sqrt{6} \times 3\sqrt{2}
+      
+      A = (4 \times 3)\sqrt{6 \times 2}
+      
+      A = 12\sqrt{12}
+      
+      A = 12\sqrt{4 \times 3}
+      
+      A = 12 \times 2\sqrt{3}
+      
+      A = 24\sqrt{3} \text{ m}^2''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_1 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_1,
+      text : r'A = 24\sqrt{3} \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_1,
+      option0 : quizParagraphIdOption0_1,
+      option1 : quizParagraphIdOption1_1,
+      option2 : quizParagraphIdOption2_1,
+      option3 : quizParagraphIdOption3_1,
+      solution : quizParagraphIdSolution_1,
+      correctAnswer : quizParagraphIdCorrectAnswer_1
+    );
+
+    final quizParagraphIdQuestion_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : '  A rectangular field has a length of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : r'3\sqrt{8} \text{ m}',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : ' and a width of ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : r'\sqrt{18} \text{ m}.',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : '\nCalculate:\n',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : '\u2022 The perimeter of the field in its simplest surd form.\n',
+      position : 6
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_2,
+      text : '\u2022 The area of the field in its simplest surd form.',
+      position : 7
+    );
+
+    final quizParagraphIdOption0_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_2,
+      text : r'P = 18\sqrt{2} \text{ m}, \quad A = 36 \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_2,
+      text : r'P = 9\sqrt{2} \text{ m}, \quad A = 24 \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_2,
+      text : r'P = 9\sqrt{2} \text{ m}, \quad A = 36 \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_2,
+      text : r'P = 18\sqrt{2} \text{ m}, \quad 24 \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_2,
+      text : r'''\text{The Perimeter:}
+      
+      P = 2(l + w)
+      
+      \therefore P = 2(3\sqrt{8} + \sqrt{18})
+      
+      P = 2(3\sqrt{4 \times 2} + \sqrt{9 \times 2})
+      
+      P = 2(3 \times 2\sqrt{2} + 3\sqrt{2})
+      
+      P = 2(6\sqrt{2} + 3\sqrt{2})
+      
+      P = 2(9\sqrt{2})
+      
+      P = 18\sqrt{2} \text{ m}
+      
+      \text{The Area:}
+      
+      A = l \times w
+      
+      A = 3\sqrt{8} \times \sqrt{18}
+      
+      A = 3\sqrt{8 \times 18}
+      
+      A = 3\sqrt{144}
+      
+      A = 3 \times 12
+      
+      A = 36 \text{ m}^2''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_2 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_2,
+      text : r'P = 18\sqrt{2} \text{ m}, \quad A = 36 \text{ m}^2',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_2,
+      option0 : quizParagraphIdOption0_2,
+      option1 : quizParagraphIdOption1_2,
+      option2 : quizParagraphIdOption2_2,
+      option3 : quizParagraphIdOption3_2,
+      solution : quizParagraphIdSolution_2,
+      correctAnswer : quizParagraphIdCorrectAnswer_2
+    );
+
+    final quizParagraphIdQuestion_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_3,
+      text : '  A rectangular swimming pool has a perimeter of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_3,
+      text : r'30 \text{ m}',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_3,
+      text : ' its length is ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_3,
+      text : r'3 \text{ m}',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_3,
+      text : ' greater tha its width. Find the exact length of the diagonal of the swimming pool in surd form.',
+      position : 5
+    );
+
+    final quizParagraphIdOption0_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_3,
+      text : r'd = \sqrt{13} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_3,
+      text : r'9\sqrt{13} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_3,
+      text : r'd = 2\sqrt{13} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_3,
+      text : r'd = 3\sqrt{13} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_3,
+      text : r'''\text{let the width be x}
+      
+      l = x + 3
+      
+      P 2(l + w)
+      
+      \therefore 30 = 2(x + 3 + x)
+      
+      30 = 2(2x + 3)
+      
+      \frac{30}{2} = 2x + 3
+      
+      15 = 2x + 3
+      
+      -2x = 3 - 15
+      
+      2x + 12
+      
+      x = 6
+      
+      \therefore w = 6 \text{ m}
+      
+      l = 6 + 3 = 9 \text{ m}
+      
+      d^2 = l^2 + w^2
+      
+      d^2 = 9^2 + 6^2
+      
+      d^2 = 81 + 36
+      
+      d^2 = 117
+      
+      d = \sqrt{117}
+      
+      d = \sqrt{9 \times 13}
+      
+      d = 3\sqrt{13} \text{ m}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_3 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_3,
+      text : r'd = 3\sqrt{13} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_3,
+      option0 : quizParagraphIdOption0_3,
+      option1 : quizParagraphIdOption1_3,
+      option2 : quizParagraphIdOption2_3,
+      option3 : quizParagraphIdOption3_3,
+      solution : quizParagraphIdSolution_3,
+      correctAnswer : quizParagraphIdCorrectAnswer_3
+    );
+
+    final quizParagraphIdQuestion_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : '  Two towns, A and B where located along two roads that meet at a right angle. Town A is ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : r'7 \text{ km}',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : ' north of the junction, while town B is ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : r'9 \text{ km}',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : ' east of the junction. Find the exact straight-line distance between the two towns in surd form.',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_4,
+      text : 'assets/images/surds_4_quiz_question_4.png',
+      isImage : true,
+      position : 6
+    );
+
+    final quizParagraphIdOption0_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_4,
+      text : r'c = \sqrt{130} \text{ km}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_4,
+      text : r'c = \sqrt{125} \text{ km}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_4,
+      text : r'c = 26\sqrt{5} \text{ km}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_4,
+      text : r'c = 5\sqrt{5} \text{ km}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_4,
+      text : r'''c^2 = a^2 + b^2
+      
+      \therefore c^2 = 7^2 + 9^2
+      
+      c^2 = 49 + 81
+      
+      c^2 = 130
+      
+      c = \sqrt{130} \text{ km}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_4 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_4,
+      text : r'c = \sqrt{130} \text{ km}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_4,
+      option0 : quizParagraphIdOption0_4,
+      option1 : quizParagraphIdOption1_4,
+      option2 : quizParagraphIdOption2_4,
+      option3 : quizParagraphIdOption3_4,
+      solution : quizParagraphIdSolution_4,
+      correctAnswer : quizParagraphIdCorrectAnswer_4
+    );
+
+    final quizParagraphIdQuestion_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_5,
+      text : '  A square has a side length of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_5,
+      text : r'4 \text{ cm}.',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_5,
+      text : ' Calculate the exact length of its diagonal in surd form.',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_5,
+      text : 'assets/images/surds_4_quiz_question_5.png',
+      isImage : true,
+      position : 4
+    );
+
+    final quizParagraphIdOption0_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_5,
+      text : r'AC = 16\sqrt{2} \text{ cm}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_5,
+      text : r'AC = 2\sqrt{2} \text{cm}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_5,
+      text : r'Ac = 4\sqrt{2} \text{ cm}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_5,
+      text : r'AC = \sqrt{2} \text{ cm}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_5,
+      text : r'''AC^2 = AB^2 + AD^2
+      
+      AC^2 = 4^2 + 4^2
+      
+      AC^2 = 16 + 16
+      
+      AC^2 = 32
+      
+      Ac = \sqrt{32}
+      
+      Ac = \sqrt{16 + 2}
+      
+      AC = 4\sqrt{2} \text{ cm}''',
+      isMath : true,
+      position : 1
+    );
+
+
+    final quizParagraphIdCorrectAnswer_5 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_5,
+      text : r'AC = 4\sqrt{2} \text{ cm}',
+      isMath : true,
+      position : 1
+    );
+
+    await QuizHelper.appendQuiz(
+      db,
+      subTopicId : subTopicId,
+      question : quizParagraphIdQuestion_5,
+      option0 : quizParagraphIdOption0_5,
+      option1 : quizParagraphIdOption1_5,
+      option2 : quizParagraphIdOption2_5,
+      option3 : quizParagraphIdOption3_5,
+      solution : quizParagraphIdSolution_5,
+      correctAnswer : quizParagraphIdCorrectAnswer_5
+    );
+
+    final quizParagraphIdQuestion_6 = await ParagraphHelper.appendParagraphBlocks(db);
   }
 }
