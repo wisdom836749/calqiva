@@ -2053,7 +2053,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : quizParagraphIdQuestion_4,
-      text : ' east of the junction. Find the exact straight-line distance between the two towns in surd form.',
+      text : ' east of the junction. Find the exact straight-line distance between the two towns in surd form.\n',
       position : 5
     );
 
@@ -2165,7 +2165,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : quizParagraphIdQuestion_5,
-      text : ' Calculate the exact length of its diagonal in surd form.',
+      text : ' Calculate the exact length of its diagonal in surd form.\n',
       position : 3
     );
 
@@ -2263,5 +2263,290 @@ class SurdsInGeometryAndApplicationsSeed {
     );
 
     final quizParagraphIdQuestion_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : '  Two town, A and B are located on the coordinate plane, town A is at ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : r'(-3, 4)',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : ' and town B is at ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : r'(5, -2).',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : ' Calculate the exact straight-line distance between the two towns in simplest surd form.\n',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_6,
+      text : 'assets/images/surds_4_quiz_question_6.png',
+      isImage : true,
+      position : 6
+    );
+
+    final quizParagraphIdOption0_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_6,
+      text : r'd = 100 \text{ units}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_6,
+      text : r'd = 10\sqrt{10} \text{ units}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_6,
+      text : r'd = 10 \text{ units}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_6,
+      text : r'd = \sqrt{10} \text{ units}',
+      isMath : true,
+      position : 2
+    );
+
+    final quizParagraphIdSolution_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_6,
+      text : r'''d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+      
+      d = \sqrt{(5 - (-3))^2 + (-2 - 4)^2}
+      
+      d = \sqrt{8^2 + (-6)^2}
+      
+      d = \sqrt{64 + 36}
+      
+      d = \sqrt{100}
+      
+      d = 100 \text{ units}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_6 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_6,
+      text : r'd = 10 \text{ units}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdQuestion_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : '  A ladder is placed against a vertical wall, the foot of thee ladder is ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : r'5 \text{ ma}',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : ' away from the wall, and the top of the ladder reaches a height of ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : r'8 \text{ m}.',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : ' Calcuate the exact length of the ladder in surd form.\n',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_7,
+      text : 'assets/images/surds_4_quiz_question_7',
+      isImage : true,
+      position : 6
+    );
+
+    final quizParagraphIdOption0_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption0_7,
+      text : r'l = 10 \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption1_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption1_7,
+      text : r'l = 13 \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption2_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption2_7,
+      text : r'l = 3\sqrt{10} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdOption3_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdOption3_7,
+      text : r'l = \sqrt{89} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdSolution_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdSolution_7,
+      text : r'''l^2 = 5^2 + 8^2
+      
+      l = \sqrt{5^2 + 8^2}
+      
+      l = \sqrt{25 + 64}
+      
+      l = \sqrt{89} \text{ m}''',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdCorrectAnswer_7 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdCorrectAnswer_7,
+      text : r'l = \sqrt{89} \text{ m}',
+      isMath : true,
+      position : 1
+    );
+
+    final quizParagraphIdQuestion_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : '  A right-angle triangle has perpendicular sides of ',
+      position : 1
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : r'7 \text{ cm}',
+      isMath : true,
+      position : 2
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : ' and ',
+      position : 3
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : r'9 \text{ cm}.',
+      isMath : true,
+      position : 4
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : ' Calculate the approximate length of the hypotenuse to ',
+      position : 5
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : r'2',
+      position : 6
+    );
+
+    await ParagraphHelper.appendTextPart(
+      db,
+      paragraphId : quizParagraphIdQuestion_8,
+      text : ' decimal places.',
+      position : 7
+    );
+
+    final quizParagraphIdOption0_8 = await ParagraphHelper.appendParagraphBlocks(db);
+
+    await ParagraphHelper.appendTextPart()
   }
 }
