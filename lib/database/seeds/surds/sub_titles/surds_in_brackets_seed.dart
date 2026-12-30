@@ -99,7 +99,7 @@ class SurdsInBracketsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : messageParagraphIdContext_1,
-      text : '  When multiplying expressions containing surds in brackets, we multiply each term in one bracketk by every term in the other bracket.',
+      text : '  When multiplying expressions containing surds in brackets, we multiply each term in one bracket by every term in the other bracket.',
       isMath : false,
       isImage : false,
       position : 1

@@ -82,7 +82,7 @@ class IntroductionOfSurdsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : r'\sqrt{2cm}',
+      text : r'\sqrt{2} \text{ cm}',
       isMath : true,
       isImage : false,
       position : 5
@@ -100,7 +100,7 @@ class IntroductionOfSurdsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : r'1.414cm',
+      text : r'1.414 \text{ cm}',
       isMath : true,
       isImage : false,
       position : 7
@@ -127,7 +127,7 @@ class IntroductionOfSurdsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : r'\sqrt{2cm}',
+      text : r'\sqrt{2} \text{ cm}',
       isMath : true,
       isImage : false,
       position : 10
