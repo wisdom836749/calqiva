@@ -92,7 +92,10 @@ class LessonContextScreen extends StatelessWidget {
     }
 
     return Padding(
-      padding : EdgeInsets.only(bottom : 12),
+      padding : EdgeInsets.only(
+        top : 15,
+        bottom : 12
+      ),
       child : Text(
         heading.heading,
         style : TextStyle(
@@ -112,7 +115,10 @@ class LessonContextScreen extends StatelessWidget {
     }
 
     return Padding(
-      padding : EdgeInsets.only(bottom : 16),
+      padding : EdgeInsets.only(
+        top : 16,
+        bottom : 12
+      ),
       child : Column(
         crossAxisAlignment : CrossAxisAlignment.start,
         children : [
@@ -120,7 +126,7 @@ class LessonContextScreen extends StatelessWidget {
             example.title,
             style : TextStyle(
               color : Colors.brown,
-              fontWeight : FontWeight.w600,
+              fontWeight : FontWeight.w700,
               fontSize : 16,
             ),
           ),

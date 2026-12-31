@@ -72,15 +72,8 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
-      text : '\n\nThese are surds.\n\n',
+      text : '\n\n  Consider a square whose area is ',
       position : 4
-    );
-
-    await ParagraphHelper.appendTextPart(
-      db,
-      paragraphId : paragraphId_1,
-      text : 'Consider a square whose area is ',
-      position : 5
     );
 
     await ParagraphHelper.appendTextPart(
@@ -88,14 +81,14 @@ class SurdsInGeometryAndApplicationsSeed {
       paragraphId : paragraphId_1,
       text : r'18cm^2',
       isMath : true,
-      position : 6
+      position : 5
     );
 
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_1,
       text : '\nTo find the length of one side:\n',
-      position : 7
+      position : 6
     );
 
     await ParagraphHelper.appendTextPart(
@@ -114,7 +107,7 @@ class SurdsInGeometryAndApplicationsSeed {
       db,
       paragraphId : paragraphId_1,
       text : '\n\n  We have obtained a surd as the exact length  of the square. This is where surds become useful in geometry.',
-      position : 9
+      position : 8
     );
 
     final headingLessonId_2 = await BlocksHelper.appendLesson(
@@ -257,7 +250,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_2,
-      text : 'assets/images/surds_4_rectangle.png',
+      text : 'assets/images/surds_4_rectangle_formula.png',
       isImage : true,
       position : 16
     );
@@ -339,7 +332,7 @@ class SurdsInGeometryAndApplicationsSeed {
     await ParagraphHelper.appendTextPart(
       db,
       paragraphId : paragraphId_2,
-      text : 'surd_4_triangle_formula.png',
+      text : 'assets/images/surds_4_triangle_formula.png',
       isImage : true,
       position : 27
     );
@@ -730,7 +723,7 @@ class SurdsInGeometryAndApplicationsSeed {
       text : 'word problems',
       style : {
         'color' : 'amber',
-        'fontWeight' : 16
+        'fontSize' : 16
       },
       position : 2
     );

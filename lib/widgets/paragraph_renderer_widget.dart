@@ -27,7 +27,6 @@ class ParagraphRendererWidget extends StatelessWidget {
            
               child : Image.asset(
                 part.text,
-                height : 150,
                 width : 150,
                 fit : BoxFit.contain,
                 errorBuilder : (context, error, stackTrace) {
